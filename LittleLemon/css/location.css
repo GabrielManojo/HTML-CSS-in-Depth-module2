@@ -1,0 +1,95 @@
+/* Location page */
+
+main.location-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.location-card,
+.map-card,
+.hours-card {
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.location-card p,
+.hours-card p {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.location-card p:last-child,
+.hours-card p:last-child {
+  margin-bottom: 0;
+}
+
+.map-card h2,
+.hours-card h2 {
+  font-size: 2rem;
+  color: #495e57;
+  margin-bottom: 18px;
+}
+
+.map-card iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: 10px;
+  display: block;
+}
+
+.hours-card p {
+  line-height: 1.6;
+}
+
+/* Desktop layout */
+@media (min-width: 768px) {
+  main.location-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .location-card {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .map-card,
+  .hours-card {
+    margin-bottom: 0;
+    height: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  main.location-page {
+    padding: 20px;
+  }
+
+  .location-card,
+  .map-card,
+  .hours-card {
+    padding: 20px;
+  }
+
+  .map-card h2,
+  .hours-card h2 {
+    font-size: 1.7rem;
+  }
+
+  .map-card iframe {
+    height: 300px;
+  }
+
+  .location-card p,
+  .hours-card p {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,23 @@
+body{
+    display: grid;
+    height: 150vh;
+    grid-template-rows: auto 1fr auto;
+}
+
+header{
+    background-color: #2C3333;
+    padding: 5em;
+    text-align: center;
+}
+
+main{
+    background-color: #395B64;
+    padding: 2em;
+    text-align: center;
+}
+
+footer{
+    background-color: #A5C9CA;
+    padding: 2em;
+    text-align: center;
+}

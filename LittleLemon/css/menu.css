@@ -1,0 +1,78 @@
+/* Menu page */
+
+main.menu-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+main.menu-page h1 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 2.2rem;
+}
+
+/* Mobile first: one column */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.menu-grid section {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.meal-type {
+  font-size: 2rem;
+  color: #495e57;
+  margin-bottom: 25px;
+}
+
+.item-name {
+  margin-bottom: 24px;
+}
+
+.item-name:last-child {
+  margin-bottom: 0;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.label {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: darkcyan;
+  white-space: nowrap;
+}
+
+.description {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 2px solid #495e57;
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Desktop: two columns */
+@media (min-width: 768px) {
+  .menu-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
